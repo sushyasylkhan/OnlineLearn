@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель администратора | OnlineLearn</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .admin-container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .admin-form {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+
+        .admin-form input,
+        .admin-form textarea {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        .admin-container button {
+            padding: 10px 18px;
+            background: #2455db;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .admin-container .delete-button {
+            background: #dc3545;
+        }
+
+        .admin-course {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-container">
+        <a href="index.html" class="logo">
+            Online<span>Learn</span>
+        </a>
+
+        <nav class="navigation">
+            <a href="index.html">Главная</a>
+            <a href="courses.html">Каталог курсов</a>
+            <a href="dashboard.html">Личный кабинет</a>
+        </nav>
+    </div>
+</header>
+
+<section class="dashboard-welcome">
+    <div>
+        <span>УПРАВЛЕНИЕ ПЛАТФОРМОЙ</span>
+        <h1>Панель администратора</h1>
+        <p>Добавление, редактирование и удаление курсов.</p>
+    </div>
+</section>
+
+<main class="admin-container">
+
+    <div class="admin-form">
+        <h2 id="formTitle">Добавить курс</h2>
+
+        <form id="courseForm">
+            <input type="hidden" id="courseId">
+
+            <input type="text" id="title"
+                   placeholder="Название курса"
+                   maxlength="200" required>
+
+            <textarea id="description"
+                      placeholder="Описание курса"
+                      required></textarea>
+
+            <input type="text" id="category"
+                   placeholder="Категория"
+                   maxlength="100" required>
+
+            <input type="text" id="image"
+                   placeholder="Иконка курса, например 📚"
+                   maxlength="255">
+
+            <button type="submit">Сохранить курс</button>
+
+            <button type="button" id="cancelButton">
+                Отмена
+            </button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <h2>Управление курсами</h2>
+
+    <div id="adminCourses"></div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 OnlineLearn. Все права защищены.</p>
+</footer>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>

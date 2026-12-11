@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обучение | OnlineLearn</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Online<span>Learn</span></a>
+
+            <nav class="navigation">
+                <a href="index.html">Главная</a>
+                <a href="courses.html">Каталог курсов</a>
+                <a href="dashboard.html">Личный кабинет</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="learning-page">
+
+        <section class="learning-hero">
+            <div>
+                <span>ТВОЁ ОБУЧЕНИЕ</span>
+                <h1 id="courseTitle">Основы программирования</h1>
+
+                <p id="courseDescription">
+                    Изучите основы программирования и научитесь создавать
+                    простые программы.
+                </p>
+            </div>
+        </section>
+
+        <section class="learning-content">
+
+            <div class="learning-sidebar">
+                <div class="learning-sidebar-heading">
+                    <span>ПРОГРАММА ОБУЧЕНИЯ</span>
+                    <h2>Содержание курса</h2>
+                </div>
+
+                <div id="lessonsList"></div>
+            </div>
+
+            <div class="learning-main">
+
+                <div class="learning-intro">
+                    <div class="learning-intro-icon">📚</div>
+
+                    <h2>Начни изучение курса</h2>
+
+                    <p>
+                        Выбирай урок из программы обучения,
+                        изучай материал и отмечай выполненные задания.
+                    </p>
+
+                    <button id="enrollButton">
+                        Записаться на курс
+                    </button>
+
+                    <p id="message"></p>
+                </div>
+
+                <div id="lessonContent" class="lesson-content" style="display: none;">
+
+                    <div class="lesson-label">УЧЕБНЫЙ МАТЕРИАЛ</div>
+
+                    <h3 id="lessonTitle"></h3>
+
+                    <p id="lessonDescription"></p>
+
+                    <div class="lesson-completion">
+                        <button id="completeLessonButton">
+                            Отметить как пройденный
+                        </button>
+
+                        <p id="lessonStatus"></p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Online Course Platform. Все права защищены.</p>
+    </footer>
+
+    <script src="js/course.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Course Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Online<span>Learn</span></a>
+
+            <nav class="navigation">
+                <a href="index.html">Главная</a>
+                <a href="courses.html">Курсы</a>
+                <a href="#about">О платформе</a>
+                <a href="login.html" class="login-link">Войти</a>
+                <a href="register.html" class="register-link">Регистрация</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-label">ОНЛАЙН-ОБУЧЕНИЕ</span>
+
+                <h1>
+                    Твои знания —<br>
+                    твой следующий <span>уровень</span>
+                </h1>
+
+                <p>
+                    Изучай программирование, веб-разработку и работу с базами данных.
+                    Учись в удобном темпе и отслеживай свой прогресс.
+                </p>
+
+                <div class="hero-buttons">
+                    <button onclick="window.location.href='courses.html'">
+                        Смотреть курсы
+                    </button>
+
+                    <a href="#about" class="learn-more">Узнать больше →</a>
+                </div>
+
+                <div class="hero-statistics">
+                    <div>
+                        <h3>4+</h3>
+                        <p>Направления обучения</p>
+                    </div>
+
+                    <div>
+                        <h3>20+</h3>
+                        <p>Учебных уроков</p>
+                    </div>
+
+                    <div>
+                        <h3>100%</h3>
+                        <p>Обучение в своём темпе</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-card main-visual-card">
+                    <div class="visual-icon">💻</div>
+                    <h3>Начни изучать IT</h3>
+                    <p>Новые знания открывают новые возможности.</p>
+
+                    <div class="visual-progress">
+                        <div class="visual-progress-info">
+                            <span>Твой потенциал</span>
+                            <span>100%</span>
+                        </div>
+                        <div class="visual-progress-line">
+                            <div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="floating-card floating-card-top">
+                    <span>🚀</span>
+                    Развивай навыки
+                </div>
+
+                <div class="floating-card floating-card-bottom">
+                    <span>📚</span>
+                    Учись каждый день
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="about">
+            <div class="section-heading">
+                <span>НАШИ ВОЗМОЖНОСТИ</span>
+                <h2>Почему стоит учиться у нас?</h2>
+                <p>Всё необходимое для удобного и последовательного обучения.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📖</div>
+                    <h3>Понятные уроки</h3>
+                    <p>Изучай материал постепенно, от простых тем к более сложным.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Отслеживание прогресса</h3>
+                    <p>Отмечай пройденные уроки и следи за результатами обучения.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Выбор направления</h3>
+                    <p>Выбирай интересующие темы и развивай нужные навыки.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="popular-courses">
+            <div class="section-heading">
+                <span>НАЧНИ ОБУЧЕНИЕ</span>
+                <h2>Популярные курсы</h2>
+                <p>Выбери направление, с которого хочешь начать.</p>
+            </div>
+
+            <div class="popular-courses-grid">
+
+                <div class="course-card">
+                    <div class="course-card-icon">💻</div>
+                    <span class="course-category">ПРОГРАММИРОВАНИЕ</span>
+                    <h3>Основы программирования</h3>
+                    <p>Изучи основные понятия программирования и научись писать первые программы.</p>
+                    <a href="course.html?id=programming">Подробнее →</a>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-card-icon">🌐</div>
+                    <span class="course-category">РАЗРАБОТКА</span>
+                    <h3>Веб-разработка</h3>
+                    <p>Познакомься с HTML, CSS и JavaScript и научись создавать сайты.</p>
+                    <a href="course.html?id=web">Подробнее →</a>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-card-icon">🗄️</div>
+                    <span class="course-category">БАЗЫ ДАННЫХ</span>
+                    <h3>Базы данных</h3>
+                    <p>Изучи SQL, научись работать с таблицами и управлять данными.</p>
+                    <a href="course.html?id=database">Подробнее →</a>
+                </div>
+
+            </div>
+
+            <div class="all-courses-button">
+                <a href="courses.html">Посмотреть все курсы →</a>
+            </div>
+        </section>
+
+        <section class="final-cta">
+            <h2>Готов начать обучение?</h2>
+            <p>Выбери свой первый курс и сделай шаг к новым знаниям.</p>
+            <button onclick="window.location.href='register.html'">
+                Начать бесплатно
+            </button>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Online Course Platform. Все права защищены.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

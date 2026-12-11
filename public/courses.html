@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог курсов | OnlineLearn</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Online<span>Learn</span></a>
+
+            <nav class="navigation">
+                <a href="index.html">Главная</a>
+                <a href="courses.html">Курсы</a>
+                <a href="dashboard.html">Личный кабинет</a>
+                <a href="login.html" class="login-link">Войти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="catalog-page">
+
+        <section class="catalog-hero">
+            <span>ТВОЁ ОБУЧЕНИЕ НАЧИНАЕТСЯ ЗДЕСЬ</span>
+            <h1>Каталог курсов</h1>
+            <p>
+                Выбирай интересующее направление, изучай новые технологии
+                и развивай навыки вместе с OnlineLearn.
+            </p>
+        </section>
+
+        <section class="catalog-content">
+
+            <div class="catalog-heading">
+                <div>
+                    <h2>Все направления</h2>
+                    <p>Выбери курс, который подходит именно тебе.</p>
+                </div>
+
+                <div class="catalog-count">
+                    4 курса
+                </div>
+            </div>
+
+            <input
+                type="text"
+                id="courseSearch"
+                placeholder="🔍  Найти курс..."
+            >
+
+            <div class="catalog-grid" id="catalogGrid">
+
+                <div class="course-card catalog-card" data-course="Основы программирования">
+                    <div class="catalog-icon">💻</div>
+                    <span class="course-category">ПРОГРАММИРОВАНИЕ</span>
+                    <h3>Основы программирования</h3>
+                    <p>
+                        Изучи базовые принципы программирования,
+                        алгоритмы и научись создавать первые программы.
+                    </p>
+                    <div class="catalog-card-bottom">
+                        <span>5 уроков</span>
+                        <button onclick="window.location.href='course.html?id=programming'">
+                            Подробнее →
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card catalog-card" data-course="Веб-разработка">
+                    <div class="catalog-icon">🌐</div>
+                    <span class="course-category">ВЕБ-ТЕХНОЛОГИИ</span>
+                    <h3>Веб-разработка</h3>
+                    <p>
+                        Познакомься с HTML, CSS и JavaScript.
+                        Научись создавать собственные веб-сайты.
+                    </p>
+                    <div class="catalog-card-bottom">
+                        <span>5 уроков</span>
+                        <button onclick="window.location.href='course.html?id=web'">
+                            Подробнее →
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card catalog-card" data-course="Базы данных">
+                    <div class="catalog-icon">🗄️</div>
+                    <span class="course-category">РАБОТА С ДАННЫМИ</span>
+                    <h3>Базы данных</h3>
+                    <p>
+                        Изучи SQL, работу с таблицами,
+                        запросами и основы проектирования баз данных.
+                    </p>
+                    <div class="catalog-card-bottom">
+                        <span>5 уроков</span>
+                        <button onclick="window.location.href='course.html?id=database'">
+                            Подробнее →
+                        </button>
+                    </div>
+                </div>
+
+                <div class="course-card catalog-card" data-course="Python">
+                    <div class="catalog-icon">🐍</div>
+                    <span class="course-category">ЯЗЫК ПРОГРАММИРОВАНИЯ</span>
+                    <h3>Python</h3>
+                    <p>
+                        Освой основы Python, изучи переменные,
+                        условия, циклы и функции.
+                    </p>
+                    <div class="catalog-card-bottom">
+                        <span>5 уроков</span>
+                        <button onclick="window.location.href='course.html?id=python'">
+                            Подробнее →
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <p id="noCoursesMessage" style="display: none;">
+                По вашему запросу курсы не найдены.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Online Course Platform. Все права защищены.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

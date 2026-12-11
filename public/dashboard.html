@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет | OnlineLearn</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Online<span>Learn</span></a>
+
+            <nav class="navigation">
+                <a href="index.html">Главная</a>
+                <a href="courses.html">Каталог курсов</a>
+                <a href="#" id="logout" class="login-link">Выйти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="dashboard-page">
+
+        <section class="dashboard-welcome">
+            <div>
+                <span>ЛИЧНОЕ ПРОСТРАНСТВО</span>
+                <h1>Личный кабинет</h1>
+                <p>Здесь ты можешь управлять обучением и следить за своим прогрессом.</p>
+            </div>
+        </section>
+
+        <section class="dashboard-content">
+
+            <div class="dashboard-profile">
+                <div class="profile-avatar">👤</div>
+
+                <div class="profile-information">
+                    <span>ТВОЙ ПРОФИЛЬ</span>
+                    <h2 id="username">Пользователь</h2>
+                    <p id="email">Email</p>
+                    <p class="profile-description">
+                        Добро пожаловать на образовательную платформу!
+                    </p>
+                </div>
+            </div>
+
+            <div class="dashboard-section-heading">
+                <div>
+                    <h2>Моё обучение</h2>
+                    <p>Курсы, на которые ты записался.</p>
+                </div>
+
+                <a href="courses.html">Найти курс →</a>
+            </div>
+
+            <div id="myCourses">
+                <div class="course-card">
+                    <h3>Вы пока не записаны на курсы</h3>
+                    <p>Выбери интересующее направление и начни обучение.</p>
+                    <a href="courses.html">Посмотреть курсы →</a>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Online Course Platform. Все права защищены.</p>
+    </footer>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
